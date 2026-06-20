@@ -1,0 +1,30 @@
+{
+  "_comment": "TODO: Replace this placeholder with your real google-services.json from Firebase Console (https://console.firebase.google.com). Download it from Project Settings > Your apps > Android app.",
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "care-agent-placeholder",
+    "storage_bucket": "care-agent-placeholder.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:0000000000000000000000",
+        "android_client_info": {
+          "package_name": "com.careagent.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "YOUR_FIREBASE_API_KEY_HERE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

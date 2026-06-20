@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">간병 에이전트</string>
+    <string name="home_title">오늘의 간병 업무</string>
+    <string name="pending_tasks">대기 중인 업무</string>
+    <string name="completed_tasks">완료된 업무</string>
+    <string name="open_chat">AI 에이전트와 대화</string>
+    <string name="handoff_summary">인수인계 요약 보기</string>
+    <string name="chat_hint">업무 내용을 입력하세요...</string>
+    <string name="send">전송</string>
+    <string name="agent_thinking">에이전트가 업무를 처리 중입니다...</string>
+    <string name="high_priority">긴급</string>
+    <string name="normal_priority">일반</string>
+    <string name="task_done">완료</string>
+    <string name="task_pending">대기</string>
+    <string name="handoff_title">인수인계 현황</string>
+    <string name="completed_this_shift">이번 교대 완료 업무</string>
+    <string name="pending_next_shift">다음 교대 대기 업무</string>
+    <string name="notify_next_caregiver">다음 간병인에게 알림 보내기</string>
+    <string name="no_tasks">업무가 없습니다</string>
+    <string name="task_created">새 업무가 생성되었습니다</string>
+    <string name="error_api">API 오류가 발생했습니다</string>
+    <string name="welcome_message">안녕하세요! 오늘 간병 업무를 말씀해 주세요. 예: \"오전 11시에 미음 절반 드셨고 해열제 먹였어. 저녁엔 혈압 체크해줘\"</string>
+</resources>
